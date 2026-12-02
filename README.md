@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [FLOOR 14 | Official Trailer | A Malaysian Noir Detective Game | Coming Soon](https://www.youtube.com/watch?v=Qn6BQkWvTc4)
+- [He didn&#39;t jump. | FLOOR 14 - Malaysian Noir Detective Game | Coming Soon](https://www.youtube.com/shorts/vUrA0CbtQqw)
 - [🚨 BREAKING NEWS: Gold Prices Crash in Malaysia! 🇲🇾](https://www.youtube.com/watch?v=oZANVqS_rCY)
-- [HireOps AI — Fully Autonomous AI Recruiting Platform | Mistral AI Hackathon 2026](https://www.youtube.com/watch?v=bfPT4xYAN_g)
 - [Kodiyile Malliyapoo 🌸 | AI Chill Mix | Ilaiyaraaja Timeless Classic &lpar;Tamil Retro Reimagined&rpar;](https://www.youtube.com/watch?v=Zi79S4Va3JE)
 - [Kodiyile Malliyapoo 🌸 | AI Chill Mix | Ilaiyaraaja Timeless Classic #tamilremix #song  #love #tamil](https://www.youtube.com/shorts/TkpqjrdmHK4)
 - [Vaan Nila – Midnight Chill Version 🌙✨ | Tamil Classic Reborn](https://www.youtube.com/watch?v=ydlQe1bGnGw)
-- [Vaan Nila – Midnight Chill Version 🌌 | Tamil Retro Vibes #shorts   #song #aimusic #spb #msv  #love](https://www.youtube.com/shorts/senCK4iy8aM)
 <!-- YOUTUBE:END -->
 
 <p align="center">
