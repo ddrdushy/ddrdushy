@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [Only 6 in 10 named the right killer 🚉 Floor 14 stats 23 Dec #Shorts](https://www.youtube.com/shorts/Qml_XSqNy6k)
+- [Three suspects. Who is telling the truth? #Shorts](https://www.youtube.com/shorts/nSa60fqb63g)
 - [Case 3: The Unclaimed, George Town #Shorts](https://www.youtube.com/shorts/NbLDMjnao1s)
 - [Only 1 in 3 detectives got it right #Shorts](https://www.youtube.com/shorts/33xZuT47KeI)
 - [Case 2: Container 47, Port Klang #Shorts](https://www.youtube.com/shorts/qeHqXgCFddA)
 - [Where does this lift stop next? #Shorts](https://www.youtube.com/shorts/0VZ7duOtPFc)
-- [Side case: The Durian Stall, SS2 #Shorts](https://www.youtube.com/shorts/vTedic2xtSU)
-- [Can you read this note? Detective puzzle #Shorts](https://www.youtube.com/shorts/NWgB08dg0AU)
 <!-- YOUTUBE:END -->
 
 <p align="center">
