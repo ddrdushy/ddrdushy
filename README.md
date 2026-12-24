@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [A detective case for Christmas Eve #Shorts](https://www.youtube.com/shorts/iXgmOB9H0Tg)
+- [Floor 14: Your Detective Card Is Here 🕵️💳 &lpar;Top 3 get a secret&rpar; #Shorts](https://www.youtube.com/shorts/Q9osGu4-NyI)
 - [Only 6 in 10 named the right killer 🚉 Floor 14 stats 23 Dec #Shorts](https://www.youtube.com/shorts/Qml_XSqNy6k)
 - [Three suspects. Who is telling the truth? #Shorts](https://www.youtube.com/shorts/nSa60fqb63g)
 - [Case 3: The Unclaimed, George Town #Shorts](https://www.youtube.com/shorts/NbLDMjnao1s)
 - [Only 1 in 3 detectives got it right #Shorts](https://www.youtube.com/shorts/33xZuT47KeI)
-- [Case 2: Container 47, Port Klang #Shorts](https://www.youtube.com/shorts/qeHqXgCFddA)
-- [Where does this lift stop next? #Shorts](https://www.youtube.com/shorts/0VZ7duOtPFc)
 <!-- YOUTUBE:END -->
 
 <p align="center">
