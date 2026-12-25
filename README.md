@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [100 DETECTIVES. One floor. One mystery. 🕵️ Floor 14 #Shorts](https://www.youtube.com/shorts/KTlpNWeEzog)
+- [Stuck in Floor 14? 4 tips #Shorts](https://www.youtube.com/shorts/lSa4TaHxaNM)
+- [Merry Christmas, detective #Shorts](https://www.youtube.com/shorts/E4J4UH5c648)
 - [96 detectives... 4 more to 100 🕵️ Floor 14 #Shorts](https://www.youtube.com/shorts/7-Q8Ivh9t80)
 - [Case 4: Sea Street, Colombo #Shorts](https://www.youtube.com/shorts/NWi52eZ8AkM)
 - [A detective case for Christmas Eve #Shorts](https://www.youtube.com/shorts/iXgmOB9H0Tg)
-- [Floor 14: Your Detective Card Is Here 🕵️💳 &lpar;Top 3 get a secret&rpar; #Shorts](https://www.youtube.com/shorts/Q9osGu4-NyI)
-- [Only 6 in 10 named the right killer 🚉 Floor 14 stats 23 Dec #Shorts](https://www.youtube.com/shorts/Qml_XSqNy6k)
-- [Three suspects. Who is telling the truth? #Shorts](https://www.youtube.com/shorts/nSa60fqb63g)
 <!-- YOUTUBE:END -->
 
 <p align="center">
