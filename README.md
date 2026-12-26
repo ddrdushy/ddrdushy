@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [Case 5: Menara Sinar, Jalan Ampang #Shorts](https://www.youtube.com/shorts/39_x8Ax_OwM)
 - [100 DETECTIVES. One floor. One mystery. 🕵️ Floor 14 #Shorts](https://www.youtube.com/shorts/KTlpNWeEzog)
 - [Stuck in Floor 14? 4 tips #Shorts](https://www.youtube.com/shorts/lSa4TaHxaNM)
 - [Merry Christmas, detective #Shorts](https://www.youtube.com/shorts/E4J4UH5c648)
 - [96 detectives... 4 more to 100 🕵️ Floor 14 #Shorts](https://www.youtube.com/shorts/7-Q8Ivh9t80)
 - [Case 4: Sea Street, Colombo #Shorts](https://www.youtube.com/shorts/NWi52eZ8AkM)
-- [A detective case for Christmas Eve #Shorts](https://www.youtube.com/shorts/iXgmOB9H0Tg)
 <!-- YOUTUBE:END -->
 
 <p align="center">
