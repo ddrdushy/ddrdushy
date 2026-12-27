@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [Get your name on the Floor 14 roster #Shorts](https://www.youtube.com/shorts/AS4F854faaI)
+- [Biggest day yet: +53 detectives in 24 hours 🤯 Floor 14 #Shorts](https://www.youtube.com/shorts/zL4PX6mHICs)
+- [Case 6: Black Floor, Pulau Indah #Shorts](https://www.youtube.com/shorts/IkBvjpMcRZE)
 - [Unscramble this KL street #Shorts](https://www.youtube.com/shorts/2UCgeCUP_uE)
 - [Only 21 of 32 named the killer. Would you? 🔦 Floor 14 #Shorts](https://www.youtube.com/shorts/PxT7qjSsjys)
 - [Case 5: Menara Sinar, Jalan Ampang #Shorts](https://www.youtube.com/shorts/39_x8Ax_OwM)
-- [100 DETECTIVES. One floor. One mystery. 🕵️ Floor 14 #Shorts](https://www.youtube.com/shorts/KTlpNWeEzog)
-- [Stuck in Floor 14? 4 tips #Shorts](https://www.youtube.com/shorts/lSa4TaHxaNM)
-- [Merry Christmas, detective #Shorts](https://www.youtube.com/shorts/E4J4UH5c648)
 <!-- YOUTUBE:END -->
 
 <p align="center">
