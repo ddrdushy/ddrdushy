@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [Detectives, report in #Shorts](https://www.youtube.com/shorts/MBgEu_tuFw0)
+- [A noir detective game made in KL #Shorts](https://www.youtube.com/shorts/9-7Dcc-Ege0)
 - [200+ detectives, 27 countries: time just stopped on Floor 14 🧊 #Shorts](https://www.youtube.com/shorts/OBCIyDdO0_E)
 - [The clock stopped at 2:47. What is the angle? #Shorts](https://www.youtube.com/shorts/qt96CLaMjLk)
 - [Case 7: The Screen. Season One finale #Shorts](https://www.youtube.com/shorts/LvFR-Wrnn6s)
 - [Get your name on the Floor 14 roster #Shorts](https://www.youtube.com/shorts/AS4F854faaI)
-- [Biggest day yet: +53 detectives in 24 hours 🤯 Floor 14 #Shorts](https://www.youtube.com/shorts/zL4PX6mHICs)
-- [Case 6: Black Floor, Pulau Indah #Shorts](https://www.youtube.com/shorts/IkBvjpMcRZE)
 <!-- YOUTUBE:END -->
 
 <p align="center">
