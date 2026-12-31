@@ -115,12 +115,12 @@ SME-ready compliance engine
 # 📺 Latest YouTube Uploads (Auto-updated)
 
 <!-- YOUTUBE:START -->
+- [Selamat Tahun Baru from Floor 14 #Shorts](https://www.youtube.com/shorts/QNZdKFs4hH8)
+- [One more case before midnight? #Shorts](https://www.youtube.com/shorts/Ik4Q2N8fh2o)
 - [A detective game in your phone browser #Shorts](https://www.youtube.com/shorts/brGtbtjVZ0g)
 - [Decode this telegram #Shorts](https://www.youtube.com/shorts/xwlo8SJBNos)
 - [Our biggest day yet: 16 cases closed in 24 hours on Floor 14 📈 #Shorts](https://www.youtube.com/shorts/j7zjrY8mMQ4)
 - [Detectives, report in #Shorts](https://www.youtube.com/shorts/MBgEu_tuFw0)
-- [A noir detective game made in KL #Shorts](https://www.youtube.com/shorts/9-7Dcc-Ege0)
-- [200+ detectives, 27 countries: time just stopped on Floor 14 🧊 #Shorts](https://www.youtube.com/shorts/OBCIyDdO0_E)
 <!-- YOUTUBE:END -->
 
 <p align="center">
